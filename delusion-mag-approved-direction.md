@@ -9,7 +9,7 @@ Chad signed off on the interior layout direction after six review rounds. This i
 
 ## Style guide and layout library (built Dec 8, 2026)
 - **Style guide (web):** https://sifphotos.github.io/delusion-style-guide/ (GitHub repo sifphotos/delusion-style-guide)
-  - One scrolling page that shows all 70 layouts by code (FB, OP, IN, BB). OP-20 to OP-25 and IN-17 to IN-30 were added Dec 18, 2026. OP-26 was added Dec 19, 2026.
+  - One scrolling page that shows all 72 layouts by code (FB, OP, IN, BB). OP-20 to OP-25 and IN-17 to IN-30 were added Dec 18, 2026. OP-26, BB-08 and BB-09 were added Dec 19, 2026.
   - Click any spread to enlarge it.
   - It also covers the rules, the type and the colours.
 - **Affinity layout library:** TayTay > Delusion Mag Move > Delusion Mag - Layout Redesign > 09 Layout Library > `delusion mag - layout library.af`
@@ -115,6 +115,7 @@ Locked in from the Cam Kirk Night School: Final Exams recap, open to any event. 
 - BTS dump: the grid and the pile
 - The poster wall
 - The Delusion Directory and the ads
+- BB-08 The sprayed tag and BB-09 The flats sheet (from the Oberon Asscher Barrel-Tech ad, Dec 19, 2026)
 
 ## Still to do
 - Install the fonts from `09 Layout Library/fonts to install`.
