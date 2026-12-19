@@ -3,13 +3,13 @@
 Chad signed off on the interior layout direction after six review rounds. This is the set that goes into the Affinity template file.
 
 **Where it lives**
-- Deck: TayTay drive > Delusion Mag Move > Delusion Mag - Layout Redesign > 08 Approved Direction > `12 delusion mag - the approved direction.pdf`. It has the first 49 layouts plus the font shortlist. OP-20 and IN-17 to IN-24 (Dec 18) are on the style guide site only.
+- Deck: TayTay drive > Delusion Mag Move > Delusion Mag - Layout Redesign > 08 Approved Direction > `12 delusion mag - the approved direction.pdf`. It has the first 49 layouts plus the font shortlist. OP-20 to OP-24 and IN-17 to IN-27 (Dec 18) are on the style guide site only.
 - Build scripts: the same folder, under `scripts/`
 - Earlier rounds: folders 01 to 07 in the same place
 
 ## Style guide and layout library (built Dec 8, 2026)
 - **Style guide (web):** https://sifphotos.github.io/delusion-style-guide/ (GitHub repo sifphotos/delusion-style-guide)
-  - One scrolling page that shows all 58 layouts by code (FB, OP, IN, BB). OP-20 and IN-17 to IN-24 were added Dec 18, 2026.
+  - One scrolling page that shows all 65 layouts by code (FB, OP, IN, BB). OP-20 to OP-24 and IN-17 to IN-27 were added Dec 18, 2026.
   - Click any spread to enlarge it.
   - It also covers the rules, the type and the colours.
 - **Affinity layout library:** TayTay > Delusion Mag Move > Delusion Mag - Layout Redesign > 09 Layout Library > `delusion mag - layout library.af`
@@ -30,6 +30,7 @@ Chad signed off on the interior layout direction after six review rounds. This i
 - Other fonts are allowed per article. In use: League Gothic, Anton, Archivo Expanded Black, Abril Fatface and the poster wall set. All are Google Fonts, free for commercial use.
 - Pixel quotes (Dec 18, 2026, first on the Skye Morales editorial): Doto Black is the main pixel font, with Press Start 2P and Handjet Bold as alternates. All three are Google Fonts under the OFL, free for commercial use. Stack the lines with no line space and set them in a colour from the story, never across a face or hair.
 - Giant quote (IN-19): Inter Tight Medium, a free Google Font (OFL). Tight tracking and line spacing, staggered edge to edge.
+- Comic and pop-up type (Dec 18, first on the Euro Q&A): Bangers for comic words and caption boxes, Alfa Slab One for the word up the page, Space Mono for the loading lines. All Google Fonts under the OFL.
 - The Issue 01 folio stays unchanged and the bottom corners stay clear. White folio over dark, black over light.
 - The cover, the Delusion Directory and the ads stay as they are. Directory note: alternate the colours, and put nothing pink or soft behind the guys.
 - Colour pages are welcome when the colour is pulled from the clothes. Knockout boxes use the page colour for the text.
@@ -63,6 +64,7 @@ Chad signed off on the interior layout direction after six review rounds. This i
 - The giant word, people in front
 - Uptown in one colour, with two right-page versions
 - The oval window (OP-20, added Dec 18)
+- Comic pop, the shirt finishes the line, split at the fold with people in front, the logo up close (OP-21 to OP-24, added Dec 18 from the Euro Q&A)
 
 **Inside the stories**
 - Photo + stacked quote + text
@@ -91,6 +93,13 @@ Locked in from the Skye Morales mockups, but open to any story. Chad picks which
 - IN-22 The band
 - IN-23 The oval story page
 - IN-24 The last word + credits
+
+**The Q&A set (added Dec 18, 2026)**
+
+Locked in from the Euro Q&A mockups, open to any Q&A. Colours are sampled from the shoot. IN-19 works as its full-page quote.
+- IN-25 The word up the page + pop-ups
+- IN-26 The read + the notepad
+- IN-27 The overhead + quote + notepad
 
 **Back of book**
 - Playback, plus the contact sheet version
