@@ -3,13 +3,13 @@
 Chad signed off on the interior layout direction after six review rounds. This is the set that goes into the Affinity template file.
 
 **Where it lives**
-- Deck: TayTay drive > Delusion Mag Move > Delusion Mag - Layout Redesign > 08 Approved Direction > `12 delusion mag - the approved direction.pdf`. It has the first 49 layouts plus the font shortlist. OP-20 to OP-24 and IN-17 to IN-27 (Dec 18) are on the style guide site only.
+- Deck: TayTay drive > Delusion Mag Move > Delusion Mag - Layout Redesign > 08 Approved Direction > `12 delusion mag - the approved direction.pdf`. It has the first 49 layouts plus the font shortlist. OP-20 to OP-25 and IN-17 to IN-30 (Dec 18) are on the style guide site only.
 - Build scripts: the same folder, under `scripts/`
 - Earlier rounds: folders 01 to 07 in the same place
 
 ## Style guide and layout library (built Dec 8, 2026)
 - **Style guide (web):** https://sifphotos.github.io/delusion-style-guide/ (GitHub repo sifphotos/delusion-style-guide)
-  - One scrolling page that shows all 65 layouts by code (FB, OP, IN, BB). OP-20 to OP-24 and IN-17 to IN-27 were added Dec 18, 2026.
+  - One scrolling page that shows all 69 layouts by code (FB, OP, IN, BB). OP-20 to OP-25 and IN-17 to IN-30 were added Dec 18, 2026.
   - Click any spread to enlarge it.
   - It also covers the rules, the type and the colours.
 - **Affinity layout library:** TayTay > Delusion Mag Move > Delusion Mag - Layout Redesign > 09 Layout Library > `delusion mag - layout library.af`
@@ -100,6 +100,14 @@ Locked in from the Euro Q&A mockups, open to any Q&A. Colours are sampled from t
 - IN-25 The word up the page + pop-ups
 - IN-26 The read + the notepad
 - IN-27 The overhead + quote + notepad
+
+**The event recap set (added Dec 18, 2026)**
+
+Locked in from the Cam Kirk Night School: Final Exams recap, open to any event. Colours come from the event branding.
+- OP-25 The line repeated
+- IN-28 The cropped word + the text page
+- IN-29 The night, in blocks
+- IN-30 The photo inside the letters
 
 **Back of book**
 - Playback, plus the contact sheet version
